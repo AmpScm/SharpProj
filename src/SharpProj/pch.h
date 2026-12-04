@@ -15,12 +15,12 @@
 #pragma comment(lib, "proj.lib")
 #pragma comment(lib, "lzma.lib")
 #pragma comment(lib, "tiff.lib")
-#pragma comment(lib, "zlib.lib")
+#pragma comment(lib, "libzs.lib")
 #else
 #pragma comment(lib, "proj_d.lib")
 #pragma comment(lib, "lzma.lib")
 #pragma comment(lib, "tiffd.lib")
-#pragma comment(lib, "zlibd.lib")
+#pragma comment(lib, "libzsd.lib")
 #endif
 #pragma comment(lib, "sqlite3.lib")
 
