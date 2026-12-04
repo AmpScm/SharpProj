@@ -1,0 +1,31 @@
+<Solution>
+  <Configurations>
+    <BuildType Name="Debug" />
+    <BuildType Name="DebugCore" />
+    <BuildType Name="Release" />
+    <BuildType Name="ReleaseCore" />
+    <Platform Name="ARM64" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/Library/">
+    <File Path="../README.md" />
+    <File Path=".editorconfig" />
+    <Project Path="SharpProj.NetTopologySuite/SharpProj.NetTopologySuite.csproj" />
+    <Project Path="SharpProj/SharpProj.vcxproj" />
+  </Folder>
+  <Folder Name="/Tests/">
+    <Project Path="SharpProj.Tests/SharpProj.Tests.csproj">
+      <Platform Solution="*|ARM64" Project="ARM64" />
+      <Platform Solution="*|x64" Project="x64" />
+      <Platform Solution="*|x86" Project="x86" />
+    </Project>
+  </Folder>
+  <Folder Name="/Tools and Demos/">
+    <Project Path="SharpProj.CrsExplorer/SharpProj.CrsExplorer.csproj">
+      <Platform Solution="*|ARM64" Project="ARM64" />
+      <Platform Solution="*|x64" Project="x64" />
+      <Platform Solution="*|x86" Project="x86" />
+    </Project>
+  </Folder>
+</Solution>

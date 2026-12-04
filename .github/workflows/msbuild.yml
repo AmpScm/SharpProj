@@ -8,7 +8,7 @@ on:
 
 env:
   # Path to the solution file relative to the root of the project.
-  SOLUTION_FILE_PATH: build/src/SharpProj.sln
+  SOLUTION_FILE_PATH: build/src/SharpProj.slnx
   buildDir: '${{ github.workspace }}/build'
   vcpkgExe: '${{ github.workspace }}/vcpkg/vcpkg.exe'
 
@@ -26,7 +26,7 @@ jobs:
       uses: lukka/run-vcpkg@v11
       with:
         vcpkgDirectory: '${{ github.workspace }}/vcpkg'
-        vcpkgGitCommitId: bf1ca0b08452bf9ecea957ed38453384d31cab5e
+        vcpkgGitCommitId: e847a87ca2cf996c461f2c9d58f7ed0c53872649
 
     - name: Show VCPKG version directly
       run: ${{env.vcpkgExe}} --version

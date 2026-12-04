@@ -22,11 +22,13 @@ namespace SharpProj {
         }
 
     protected:
+#ifndef NETCORE
         ProjException(System::Runtime::Serialization::SerializationInfo^ info, System::Runtime::Serialization::StreamingContext context)
             : Exception(info, context)
         {
 
         }
+#endif
     };
 
 
@@ -52,11 +54,13 @@ namespace SharpProj {
         }
 
     protected:
+#ifndef NETCORE
         ProjOperationException(System::Runtime::Serialization::SerializationInfo^ info, System::Runtime::Serialization::StreamingContext context)
             : ProjException(info, context)
         {
 
         }
+#endif
 
     private:
         static String^ StripMessage(String^ s)
@@ -92,11 +96,13 @@ namespace SharpProj {
         }
 
     protected:
+#ifndef NETCORE
         ProjOperationArgumentException(System::Runtime::Serialization::SerializationInfo^ info, System::Runtime::Serialization::StreamingContext context)
             : ProjOperationException(info, context)
         {
 
         }
+#endif
     };
 
     [Serializable]
@@ -121,11 +127,13 @@ namespace SharpProj {
         }
 
     protected:
+#ifndef NETCORE
         ProjTransformException(System::Runtime::Serialization::SerializationInfo^ info, System::Runtime::Serialization::StreamingContext context)
             : ProjException(info, context)
         {
 
         }
+#endif
     };
 
     [Serializable]
@@ -150,10 +158,12 @@ namespace SharpProj {
         }
 
     protected:
+#ifndef NETCORE
         ProjTypeException(System::Runtime::Serialization::SerializationInfo^ info, System::Runtime::Serialization::StreamingContext context)
             : ProjException(info, context)
         {
 
         }
+#endif
     };
 }

@@ -99,4 +99,6 @@ void DisposeIfNotNull(T% what)
 
 #define nameof(x) #x
 
+#pragma warning(disable: 4679) // Type could not be imported from newer .net
+
 #endif //PCH_H
